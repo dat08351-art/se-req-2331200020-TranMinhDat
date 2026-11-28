@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:28:20.795Z",
+  "savedAt": "2026-11-28T06:30:10.515Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -22,6 +22,16 @@
       "id": "dab22cfa-4d92-4810-9688-d73e352b241e",
       "title": "US001 - Prerequisite validation when adding a course",
       "description": "As a Student, I want the system to validate prerequisites when I add a course to my roadmap, so that I never plan a course I cannot take.\nAcceptance Criteria:\n- PASS: adding a course whose prerequisites are completed adds it to the roadmap.\n- FAIL: adding a course with missing prerequisites is blocked and shows the missing course codes.\n- PASS: the warning lists each unmet prerequisite by code and name.",
+      "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "19494f1d-5807-47e4-baa0-bfcf5115bb41",
+      "title": "US002 - Drag-and-drop calendar with 8 AM warning",
+      "description": "As a Student, I want to drag and drop classes into a weekly calendar and get a warning for 8:00 AM classes, so that I can build a timetable that fits my life.\nAcceptance Criteria:\n- PASS: dragging a class card onto a calendar slot places it in that slot.\n- PASS: choosing a class that starts at 8:00 AM shows a visible oversleep warning.\n- FAIL: two classes in the same time slot are flagged as a schedule conflict.",
       "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
       "status": "todo",
       "type": "User Story",
