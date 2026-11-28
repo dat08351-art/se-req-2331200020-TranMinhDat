@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:01:05.467Z",
+  "savedAt": "2026-11-28T07:02:38.067Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -65,6 +65,36 @@
       "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "af0152f9-5a5a-45d6-aaf3-9a4f78b1600c",
+      "title": "NFR Epic 1: Security & Eligibility: enforce .edu email verification at registratio",
+      "description": "Security & Eligibility: enforce .edu email verification at registration; only authenticated university members can list, chat, or bid; reject and log non-.edu signup attempts.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "54afd21e-750e-4812-ad54-3934e4f96543",
+      "title": "NFR Epic 2: Safety & Privacy: block in-app chat until a campus Safe Exchange Zone ",
+      "description": "Safety & Privacy: block in-app chat until a campus Safe Exchange Zone is selected for the meetup; keep personal contact details masked until both parties confirm the deal.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "afce436c-2ed6-4b51-97c2-38f3ddfab331",
+      "title": "NFR Epic 3: Usability & Performance: barcode scanning auto-fills a textbook listin",
+      "description": "Usability & Performance: barcode scanning auto-fills a textbook listing (title + ISBN) within 3 seconds on a mid-range phone, with a manual-entry fallback for items without barcodes.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
