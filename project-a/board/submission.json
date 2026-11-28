@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:18:21.755Z",
+  "savedAt": "2026-11-28T06:28:20.795Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "dab22cfa-4d92-4810-9688-d73e352b241e",
+      "title": "US001 - Prerequisite validation when adding a course",
+      "description": "As a Student, I want the system to validate prerequisites when I add a course to my roadmap, so that I never plan a course I cannot take.\nAcceptance Criteria:\n- PASS: adding a course whose prerequisites are completed adds it to the roadmap.\n- FAIL: adding a course with missing prerequisites is blocked and shows the missing course codes.\n- PASS: the warning lists each unmet prerequisite by code and name.",
+      "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Head of Advising says: \"The system needs to stop them from even asking.\" This is too vague to build because it does not define the concrete mechanism or the boundary of the behavior. It is unclear whether the system should disable the enrollment button, show a validation error, auto-reply to emails, or block registration entirely. Without a defined action and trigger condition, developers cannot implement or test a specific pass/fail outcome.",
     "ambiguity2": "The Registrar says: \"The system needs to link to the live database.\" The terms \"link\" and \"live\" are not technical specifications. It is undefined whether the integration is a REST API call, direct database access, or periodic batch synchronization, and how often \"live\" data is refreshed (real-time, every minute, or hourly). Without a defined integration method and refresh frequency, developers cannot guarantee seat-availability accuracy, system performance, or data security.",
