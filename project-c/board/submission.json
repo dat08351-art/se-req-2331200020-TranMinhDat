@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:14:38.427Z",
+  "savedAt": "2026-11-28T07:18:23.459Z",
   "groups": [
     {
       "id": "cde2acd3-9233-4471-832c-90495829e847",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "a6e02a16-3622-43a4-9752-b8dbbad81e2e",
+      "title": "US001 - Order from phone before reaching the cafeteria",
+      "description": "As a Student, I want to browse the menu and place an order from my phone while walking from class, so that I skip the 20-minute lunch line.\nAcceptance Criteria:\n- PASS: an order can be placed in at most 3 taps from the home screen.\n- PASS: a placed order appears on the kitchen display with a timestamp.\n- FAIL: an order can be placed for an item currently marked Sold Out.",
+      "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Chef says: \"I need to be able to mark an item as Sold Out instantly.\" The word \"instantly\" has no measurable target: the acceptable propagation delay to every student phone (1 second? 5 seconds?) is undefined, it is unclear who is allowed to toggle the status (head chef only or any kitchen staff), and the notes do not say what happens to orders already in a cart or in the queue that contain the item. Without metrics and boundaries, the requirement cannot be tested.",
     "ambiguity2": "The student with a nut allergy says: \"I need to filter the entire menu. If I check No Peanuts, I do not even want to see the peanut butter cookie.\" The boundary of the filter is unclear: the supported allergen list is undefined, nobody specifies who maintains and verifies the ingredient/allergen data for each menu item, and cross-contamination cases (\"may contain traces\") are not addressed. A filter with undefined data ownership and scope cannot be implemented or verified.",
