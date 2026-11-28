@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:11:32.228Z",
+  "savedAt": "2026-11-28T07:12:27.474Z",
   "groups": [
     {
       "id": "cde2acd3-9233-4471-832c-90495829e847",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The Chef says: \"I need to be able to mark an item as Sold Out instantly.\" The word \"instantly\" has no measurable target: the acceptable propagation delay to every student phone (1 second? 5 seconds?) is undefined, it is unclear who is allowed to toggle the status (head chef only or any kitchen staff), and the notes do not say what happens to orders already in a cart or in the queue that contain the item. Without metrics and boundaries, the requirement cannot be tested.",
-    "ambiguity2": "",
+    "ambiguity2": "The student with a nut allergy says: \"I need to filter the entire menu. If I check No Peanuts, I do not even want to see the peanut butter cookie.\" The boundary of the filter is unclear: the supported allergen list is undefined, nobody specifies who maintains and verifies the ingredient/allergen data for each menu item, and cross-contamination cases (\"may contain traces\") are not addressed. A filter with undefined data ownership and scope cannot be implemented or verified.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
