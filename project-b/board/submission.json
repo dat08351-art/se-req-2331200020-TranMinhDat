@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:49:59.042Z",
+  "savedAt": "2026-11-28T06:51:14.994Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The Student Union President says: \"Only people with a valid .edu email address can create an account.\" The word \"valid\" is undefined: it does not state whether alumni, staff, or expired student addresses qualify, how ownership is verified (confirmation link, SSO, or domain check only), or what happens when the verification email bounces. Without a verification mechanism and an eligibility boundary, developers cannot implement or test account creation.",
-    "ambiguity2": "",
+    "ambiguity2": "The senior student says: \"I want to be able to auction items, not just set a fixed price.\" The auction rules are completely unspecified: no auction duration, minimum bid increment, reserve price, end-time extension on last-minute bids, or binding behavior of the winning bid. A requirement without rules cannot be implemented or verified as pass/fail.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
