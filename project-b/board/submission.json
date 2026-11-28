@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:52:12.092Z",
+  "savedAt": "2026-11-28T06:53:21.474Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -22,8 +22,8 @@
     "ambiguity1": "The Student Union President says: \"Only people with a valid .edu email address can create an account.\" The word \"valid\" is undefined: it does not state whether alumni, staff, or expired student addresses qualify, how ownership is verified (confirmation link, SSO, or domain check only), or what happens when the verification email bounces. Without a verification mechanism and an eligibility boundary, developers cannot implement or test account creation.",
     "ambiguity2": "The senior student says: \"I want to be able to auction items, not just set a fixed price.\" The auction rules are completely unspecified: no auction duration, minimum bid increment, reserve price, end-time extension on last-minute bids, or binding behavior of the winning bid. A requirement without rules cannot be implemented or verified as pass/fail.",
     "conflictSolution": "Conflict: the University Legal Team requires that the app never processes payments because the university is not a bank, while the Student Union President wants a 2% transaction fee to fund club activities. Proposed solution: keep all transaction payments peer-to-peer and off-platform (cash or Venmo) so the university never touches money; replace the mandatory 2% transaction fee with (1) an optional \"Support Clubs\" donation prompt shown after a completed deal, sent directly to the Student Union's own Venmo account, and (2) optional paid premium features (featured listing, auction boost) billed by a third-party processor under the Student Union's own merchant account. This satisfies Legal's no-payment constraint while still creating a funding stream for the Union.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Eligibility: enforce .edu email verification at registration; only authenticated university members can list, chat, or bid; reject and log non-.edu signup attempts.",
+    "nfr2": "Safety & Privacy: block in-app chat until a campus Safe Exchange Zone is selected for the meetup; keep personal contact details masked until both parties confirm the deal.",
+    "nfr3": "Usability & Performance: barcode scanning auto-fills a textbook listing (title + ISBN) within 3 seconds on a mid-range phone, with a manual-entry fallback for items without barcodes."
   }
 }
