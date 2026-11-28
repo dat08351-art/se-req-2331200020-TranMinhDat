@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:11:32.228Z",
+  "groups": [
+    {
+      "id": "cde2acd3-9233-4471-832c-90495829e847",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "3b261585-4fc3-40ba-ad90-33e047ea1d2a",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Chef says: \"I need to be able to mark an item as Sold Out instantly.\" The word \"instantly\" has no measurable target: the acceptable propagation delay to every student phone (1 second? 5 seconds?) is undefined, it is unclear who is allowed to toggle the status (head chef only or any kitchen staff), and the notes do not say what happens to orders already in a cart or in the queue that contain the item. Without metrics and boundaries, the requirement cannot be tested.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
