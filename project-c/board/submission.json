@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:12:27.474Z",
+  "savedAt": "2026-11-28T07:13:33.307Z",
   "groups": [
     {
       "id": "cde2acd3-9233-4471-832c-90495829e847",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The Chef says: \"I need to be able to mark an item as Sold Out instantly.\" The word \"instantly\" has no measurable target: the acceptable propagation delay to every student phone (1 second? 5 seconds?) is undefined, it is unclear who is allowed to toggle the status (head chef only or any kitchen staff), and the notes do not say what happens to orders already in a cart or in the queue that contain the item. Without metrics and boundaries, the requirement cannot be tested.",
     "ambiguity2": "The student with a nut allergy says: \"I need to filter the entire menu. If I check No Peanuts, I do not even want to see the peanut butter cookie.\" The boundary of the filter is unclear: the supported allergen list is undefined, nobody specifies who maintains and verifies the ingredient/allergen data for each menu item, and cross-contamination cases (\"may contain traces\") are not addressed. A filter with undefined data ownership and scope cannot be implemented or verified.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: the Chef requires \"Sold Out\" updates and incoming orders to appear instantly, while the IT Infrastructure Team requires the kitchen display to keep working offline for at least 10 minutes when the basement Wi-Fi drops - during an outage, \"instant\" propagation between kitchen and student phones is impossible. Proposed solution: adopt an offline-first design with a local cache in the cafeteria: the kitchen display reads and writes a local store and queues every change (sold-out toggles, order states) for at least 10 minutes; while connected, changes propagate in under 2 seconds; when the connection returns, the queue syncs in timestamp order and the kitchen availability status wins any conflict. This keeps lunch service running during outages while preserving near-instant updates in normal operation.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
