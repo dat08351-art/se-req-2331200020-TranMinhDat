@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:15:34.931Z",
+  "savedAt": "2026-11-28T06:16:49.267Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The Head of Advising says: \"The system needs to stop them from even asking.\" This is too vague to build because it does not define the concrete mechanism or the boundary of the behavior. It is unclear whether the system should disable the enrollment button, show a validation error, auto-reply to emails, or block registration entirely. Without a defined action and trigger condition, developers cannot implement or test a specific pass/fail outcome.",
     "ambiguity2": "The Registrar says: \"The system needs to link to the live database.\" The terms \"link\" and \"live\" are not technical specifications. It is undefined whether the integration is a REST API call, direct database access, or periodic batch synchronization, and how often \"live\" data is refreshed (real-time, every minute, or hourly). Without a defined integration method and refresh frequency, developers cannot guarantee seat-availability accuracy, system performance, or data security.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: The Registrar requires that a student cannot add a class to their roadmap if the class is full (real-time seat check), while the Head of Advising wants students to plan 4 years ahead, when seat availability for future terms is still unknown. Proposed solution: split roadmap entries into two states - \"Planned\" (tentative, allowed for any future term without a seat check) and \"Enrolled\" (requires a real-time seat check against the live registration database). Students may plan up to 4 years ahead using Planned entries; a Planned entry can only be converted to Enrolled when the live database confirms an open seat. This preserves long-term planning while enforcing the Registrar's capacity rule at enrollment time.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
