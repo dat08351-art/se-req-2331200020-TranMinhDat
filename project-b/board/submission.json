@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:00:05.723Z",
+  "savedAt": "2026-11-28T07:01:05.467Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -52,6 +52,16 @@
       "id": "26e9d78f-c6d7-4624-8e6e-6510e92f38bf",
       "title": "US004 - Auction listings with bids",
       "description": "As a Student, I want to list an item as an auction with a start price and end time, so that competing buyers can bid and I can get a fair market price.\nAcceptance Criteria:\n- PASS: a seller can create an auction listing with a start price and an end time.\n- PASS: a bid higher than the current highest bid is accepted and displayed.\n- FAIL: a bid equal to or lower than the current highest bid is rejected.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "edf337f2-96b7-4149-8a29-5c435a734eda",
+      "title": "US005 - Staff manage Safe Exchange Zones",
+      "description": "As a Staff Administrator, I want to add, edit, and deactivate Safe Exchange Zones from an admin screen, so that approved meetup locations stay current each semester.\nAcceptance Criteria:\n- PASS: an admin can create, edit, and deactivate zones from the admin screen.\n- PASS: a deactivated zone disappears from the user zone picker immediately.\n- FAIL: users without the Staff role can open the admin screen.",
       "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
       "status": "todo",
       "type": "User Story",
