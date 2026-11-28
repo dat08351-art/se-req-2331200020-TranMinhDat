@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:20:34.619Z",
+  "savedAt": "2026-11-28T07:21:23.763Z",
   "groups": [
     {
       "id": "cde2acd3-9233-4471-832c-90495829e847",
@@ -42,6 +42,16 @@
       "id": "34799445-2604-402c-af63-2894ad8e17b9",
       "title": "US003 - Opt-in push notification for daily special",
       "description": "As a Student, I want to receive an opt-in push notification at 11:30 AM about the discounted daily special, so that I can decide early what to order for lunch.\nAcceptance Criteria:\n- PASS: opted-in users receive the daily-special notification at 11:30 AM.\n- FAIL: users who did not opt in receive any marketing push.\n- PASS: the notification shows the dish name and the discount percentage.",
+      "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2027bf9e-9350-468e-a5ef-b1ba9f56b425",
+      "title": "US004 - Chef marks items Sold Out instantly",
+      "description": "As a Chef (Staff), I want to mark a menu item as Sold Out with one tap, so that students stop ordering items the kitchen no longer has.\nAcceptance Criteria:\n- PASS: one tap by the Chef sets the item status to Sold Out on the kitchen display.\n- PASS: the Sold Out status reaches active student apps within 2 seconds while connected.\n- FAIL: students can add the item to a new order after the toggle.",
       "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
       "status": "todo",
       "type": "User Story",
