@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:32:05.981Z",
+  "savedAt": "2026-11-28T06:33:02.979Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -52,6 +52,16 @@
       "id": "abe54d7b-fad3-427e-b4fb-ef8635de946d",
       "title": "US004 - Advisor manual prerequisite override with audit log",
       "description": "As an Advisor (Staff), I want to manually override a prerequisite for a student with special permission, so that exceptions are approved without email chains.\nAcceptance Criteria:\n- PASS: an advisor can override a blocked prerequisite from the student roadmap screen.\n- PASS: each override writes an audit entry with advisor ID, student ID, course, timestamp, reason.\n- FAIL: users without the Advisor role cannot see the override button.",
+      "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b2ad019b-4414-4612-95a4-9298560b5066",
+      "title": "US005 - Admin audit log review and export",
+      "description": "As an Administrator, I want to view and export the audit log of all prerequisite overrides, so that I can verify compliance during audits.\nAcceptance Criteria:\n- PASS: the log lists every override with advisor ID, student ID, course, timestamp, reason.\n- PASS: the log can be filtered by date range and exported as CSV.\n- FAIL: students and non-admin roles cannot open the audit log screen.",
       "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
       "status": "todo",
       "type": "User Story",
