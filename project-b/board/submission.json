@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:59:05.739Z",
+  "savedAt": "2026-11-28T07:00:05.723Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -42,6 +42,16 @@
       "id": "1b3cba73-6004-4345-b818-9629e0f9643e",
       "title": "US003 - Safe Exchange Zone required before chat",
       "description": "As a Student, I want the app to force selection of a campus Safe Exchange Zone before chat opens, so that every physical meetup happens in a monitored location.\nAcceptance Criteria:\n- PASS: the chat button stays disabled until a zone from the approved campus list is selected.\n- FAIL: chat can be opened without selecting a safe zone.\n- PASS: the zone picker shows only approved campus locations such as the library lobby.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "26e9d78f-c6d7-4624-8e6e-6510e92f38bf",
+      "title": "US004 - Auction listings with bids",
+      "description": "As a Student, I want to list an item as an auction with a start price and end time, so that competing buyers can bid and I can get a fair market price.\nAcceptance Criteria:\n- PASS: a seller can create an auction listing with a start price and an end time.\n- PASS: a bid higher than the current highest bid is accepted and displayed.\n- FAIL: a bid equal to or lower than the current highest bid is rejected.",
       "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
       "status": "todo",
       "type": "User Story",
