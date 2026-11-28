@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:53:21.474Z",
+  "savedAt": "2026-11-28T06:56:58.075Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "f3a34e22-19af-4664-936e-b94a46a6d062",
+      "title": "US001 - Barcode scan auto-fills textbook listing",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera to auto-fill the title and ISBN, so that I can list an item in seconds without typing.\nAcceptance Criteria:\n- PASS: scanning an ISBN barcode pre-fills the title and ISBN fields of a new listing.\n- PASS: a manual-entry form appears when the scan fails or the item has no barcode.\n- FAIL: a listing can be published with an empty title.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Student Union President says: \"Only people with a valid .edu email address can create an account.\" The word \"valid\" is undefined: it does not state whether alumni, staff, or expired student addresses qualify, how ownership is verified (confirmation link, SSO, or domain check only), or what happens when the verification email bounces. Without a verification mechanism and an eligibility boundary, developers cannot implement or test account creation.",
     "ambiguity2": "The senior student says: \"I want to be able to auction items, not just set a fixed price.\" The auction rules are completely unspecified: no auction duration, minimum bid increment, reserve price, end-time extension on last-minute bids, or binding behavior of the winning bid. A requirement without rules cannot be implemented or verified as pass/fail.",
