@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:08:08.589Z",
+  "groups": [
+    {
+      "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "4c8e5dc0-cb6f-40e3-bbe5-1caba082d351",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Head of Advising says: \"The system needs to stop them from even asking.\" This is too vague to build because it does not define the concrete mechanism or the boundary of the behavior. It is unclear whether the system should disable the enrollment button, show a validation error, auto-reply to emails, or block registration entirely. Without a defined action and trigger condition, developers cannot implement or test a specific pass/fail outcome.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
