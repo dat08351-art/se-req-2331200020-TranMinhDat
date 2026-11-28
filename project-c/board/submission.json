@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:19:30.827Z",
+  "savedAt": "2026-11-28T07:20:34.619Z",
   "groups": [
     {
       "id": "cde2acd3-9233-4471-832c-90495829e847",
@@ -32,6 +32,16 @@
       "id": "85088eb8-0932-4ac8-b05c-02e04e71e484",
       "title": "US002 - Allergen filter hides unsafe items",
       "description": "As a Student with a nut allergy, I want to filter the menu by allergens such as No Peanuts, so that unsafe dishes never appear on my screen.\nAcceptance Criteria:\n- PASS: checking No Peanuts removes every item tagged with peanuts from the menu.\n- PASS: the filter applies to the entire menu, including the daily special.\n- FAIL: any peanut-tagged item remains visible while the filter is active.",
+      "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "34799445-2604-402c-af63-2894ad8e17b9",
+      "title": "US003 - Opt-in push notification for daily special",
+      "description": "As a Student, I want to receive an opt-in push notification at 11:30 AM about the discounted daily special, so that I can decide early what to order for lunch.\nAcceptance Criteria:\n- PASS: opted-in users receive the daily-special notification at 11:30 AM.\n- FAIL: users who did not opt in receive any marketing push.\n- PASS: the notification shows the dish name and the discount percentage.",
       "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
       "status": "todo",
       "type": "User Story",
