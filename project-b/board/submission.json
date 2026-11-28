@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:49:59.042Z",
+  "groups": [
+    {
+      "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "7a0521ce-763b-4b2e-aa80-bcef383861ed",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Student Union President says: \"Only people with a valid .edu email address can create an account.\" The word \"valid\" is undefined: it does not state whether alumni, staff, or expired student addresses qualify, how ownership is verified (confirmation link, SSO, or domain check only), or what happens when the verification email bounces. Without a verification mechanism and an eligibility boundary, developers cannot implement or test account creation.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
