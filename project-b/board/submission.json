@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:58:01.891Z",
+  "savedAt": "2026-11-28T06:59:05.739Z",
   "groups": [
     {
       "id": "0b50a65c-52c3-441d-a6a4-bdb9d67c4935",
@@ -32,6 +32,16 @@
       "id": "71881f1e-41a6-47c9-890c-c1e5a7044b6e",
       "title": "US002 - Register and verify with a .edu email",
       "description": "As a Student, I want to register with my .edu email and confirm it via a verification link, so that I can trade exclusively with verified university members.\nAcceptance Criteria:\n- PASS: signup completes after clicking the verification link sent to the .edu address.\n- FAIL: registration with a non-.edu domain is rejected with a clear error message.\n- FAIL: an unverified account can list items or open chats.",
+      "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "1b3cba73-6004-4345-b818-9629e0f9643e",
+      "title": "US003 - Safe Exchange Zone required before chat",
+      "description": "As a Student, I want the app to force selection of a campus Safe Exchange Zone before chat opens, so that every physical meetup happens in a monitored location.\nAcceptance Criteria:\n- PASS: the chat button stays disabled until a zone from the approved campus list is selected.\n- FAIL: chat can be opened without selecting a safe zone.\n- PASS: the zone picker shows only approved campus locations such as the library lobby.",
       "groupId": "0ef8a326-9c87-4ea1-a9a3-ae9fc76d7a85",
       "status": "todo",
       "type": "User Story",
