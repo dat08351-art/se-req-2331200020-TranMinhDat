@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:31:11.539Z",
+  "savedAt": "2026-11-28T06:32:05.981Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -42,6 +42,16 @@
       "id": "3a9c1647-d637-4ae1-85ad-880ab2837644",
       "title": "US003 - Planned entries for full classes",
       "description": "As a Student, I want to save a full class as a Planned entry on my multi-year roadmap, so that I can plan 4 years ahead even when seats are unavailable today.\nAcceptance Criteria:\n- PASS: a full class can be added to the roadmap with status Planned.\n- FAIL: a full class cannot become Enrolled until the live database confirms an open seat.\n- PASS: Planned entries are visually labeled as tentative.",
+      "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "abe54d7b-fad3-427e-b4fb-ef8635de946d",
+      "title": "US004 - Advisor manual prerequisite override with audit log",
+      "description": "As an Advisor (Staff), I want to manually override a prerequisite for a student with special permission, so that exceptions are approved without email chains.\nAcceptance Criteria:\n- PASS: an advisor can override a blocked prerequisite from the student roadmap screen.\n- PASS: each override writes an audit entry with advisor ID, student ID, course, timestamp, reason.\n- FAIL: users without the Advisor role cannot see the override button.",
       "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
       "status": "todo",
       "type": "User Story",
