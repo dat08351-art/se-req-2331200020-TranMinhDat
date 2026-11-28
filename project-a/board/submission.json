@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:30:10.515Z",
+  "savedAt": "2026-11-28T06:31:11.539Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -32,6 +32,16 @@
       "id": "19494f1d-5807-47e4-baa0-bfcf5115bb41",
       "title": "US002 - Drag-and-drop calendar with 8 AM warning",
       "description": "As a Student, I want to drag and drop classes into a weekly calendar and get a warning for 8:00 AM classes, so that I can build a timetable that fits my life.\nAcceptance Criteria:\n- PASS: dragging a class card onto a calendar slot places it in that slot.\n- PASS: choosing a class that starts at 8:00 AM shows a visible oversleep warning.\n- FAIL: two classes in the same time slot are flagged as a schedule conflict.",
+      "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3a9c1647-d637-4ae1-85ad-880ab2837644",
+      "title": "US003 - Planned entries for full classes",
+      "description": "As a Student, I want to save a full class as a Planned entry on my multi-year roadmap, so that I can plan 4 years ahead even when seats are unavailable today.\nAcceptance Criteria:\n- PASS: a full class can be added to the roadmap with status Planned.\n- FAIL: a full class cannot become Enrolled until the live database confirms an open seat.\n- PASS: Planned entries are visually labeled as tentative.",
       "groupId": "b1dfd461-a7f4-48ba-a61c-e681fc3d7381",
       "status": "todo",
       "type": "User Story",
