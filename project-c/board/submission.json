@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:21:23.763Z",
+  "savedAt": "2026-11-28T07:22:16.043Z",
   "groups": [
     {
       "id": "cde2acd3-9233-4471-832c-90495829e847",
@@ -52,6 +52,16 @@
       "id": "2027bf9e-9350-468e-a5ef-b1ba9f56b425",
       "title": "US004 - Chef marks items Sold Out instantly",
       "description": "As a Chef (Staff), I want to mark a menu item as Sold Out with one tap, so that students stop ordering items the kitchen no longer has.\nAcceptance Criteria:\n- PASS: one tap by the Chef sets the item status to Sold Out on the kitchen display.\n- PASS: the Sold Out status reaches active student apps within 2 seconds while connected.\n- FAIL: students can add the item to a new order after the toggle.",
+      "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8ec6309d-7390-4ddd-9dd0-7a1bd9de0fac",
+      "title": "US005 - Offline kitchen display with auto sync",
+      "description": "As a Cafeteria Manager (Staff), I want the kitchen display to keep working offline for at least 10 minutes and sync afterwards, so that lunch service never stops during Wi-Fi outages.\nAcceptance Criteria:\n- PASS: the display accepts and queues orders for 10+ minutes with no internet.\n- PASS: queued changes sync automatically in order when the connection returns.\n- FAIL: the display crashes or loses queued orders during an outage.",
       "groupId": "ab7b0b6b-1c21-4185-b07b-4ac9cad42842",
       "status": "todo",
       "type": "User Story",
