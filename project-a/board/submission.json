@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:08:08.589Z",
+  "savedAt": "2026-11-28T06:15:34.931Z",
   "groups": [
     {
       "id": "1436f96b-1efc-4a02-b85c-3d2d5fa15697",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The Head of Advising says: \"The system needs to stop them from even asking.\" This is too vague to build because it does not define the concrete mechanism or the boundary of the behavior. It is unclear whether the system should disable the enrollment button, show a validation error, auto-reply to emails, or block registration entirely. Without a defined action and trigger condition, developers cannot implement or test a specific pass/fail outcome.",
-    "ambiguity2": "",
+    "ambiguity2": "The Registrar says: \"The system needs to link to the live database.\" The terms \"link\" and \"live\" are not technical specifications. It is undefined whether the integration is a REST API call, direct database access, or periodic batch synchronization, and how often \"live\" data is refreshed (real-time, every minute, or hourly). Without a defined integration method and refresh frequency, developers cannot guarantee seat-availability accuracy, system performance, or data security.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
